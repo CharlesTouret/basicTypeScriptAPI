@@ -38,14 +38,14 @@ describe('getUser', () => {
   it('test to get user', async () => { // useless test but just to have an example
     const user = {
       Nom: 'Test',
-      Prénom: 'Charles',
-      Email: 'charl.touret@gmail.com',
+      Prénom: 'Jane',
+      Email: 'jane.doe@example.com',
     };
     expect(JSON.stringify(user)).toEqual(
       JSON.stringify({
         Nom: 'Test',
-        Prénom: 'Charles',
-        Email: 'charl.touret@gmail.com',
+        Prénom: 'Jane',
+        Email: 'jane.doe@example.com',
       })
     );
   });
