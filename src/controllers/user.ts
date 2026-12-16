@@ -15,8 +15,8 @@ const getUseByEmail = async (email: string): Promise<any> => {
   const result = [{
     id: '12',
     Nom: 'Test',
-    Prénom: 'Charles',
-    Email: 'charl.touret@gmail.com',
+    Prénom: 'Jane',
+    Email: 'jane.doe@example.com',
   }];
   if (result.length === 0) throw new Error(NOT_FOUND);
   return result[0];
@@ -34,8 +34,8 @@ const getUserFromId = async (id: number): Promise<any> => {
   const result = [{
     id: '12',
     Nom: 'Test',
-    Prénom: 'Charles',
-    Email: 'charl.touret@gmail.com',
+    Prénom: 'Jane',
+    Email: 'jane.doe@example.com',
   }];
   if (result.length === 0) throw new Error(NOT_FOUND);
   return result[0];
